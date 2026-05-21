@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<NAME>BottomCam2Robot</NAME>
+<SRCDATA>""</SRCDATA>
+<DSTDATA>""</DSTDATA>
+<S2D type_id="opencv-matrix">
+  <rows>0</rows>
+  <cols>0</cols>
+  <dt>u</dt>
+  <data></data></S2D>
+<D2S type_id="opencv-matrix">
+  <rows>0</rows>
+  <cols>0</cols>
+  <dt>u</dt>
+  <data></data></D2S>
+</opencv_storage>

@@ -1,0 +1,1 @@
+using System;using System.Collections.Generic;using System.Linq;using System.Text;using System.Threading.Tasks;namespace GeneralCalibration.StationSystem{    internal class Global    {        internal static string DataDir { get; set; }    }}
